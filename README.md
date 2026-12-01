@@ -9,7 +9,7 @@ A single agent is a loop: prompt, think, act, observe. Orchestration is everythi
 
 **Verification confidence:** every entry is stamped ✅ **verified** (the claim was confirmed on the vendor's official page, the project repo, or the arXiv abstract page; verification dates 2026-09-29/30) or ⚠️ **unverified** (official-page fetch was rate-limited, so facts rest on search snippets only — never invented). Machine-readable records live in [`data/orchestration.json`](data/orchestration.json) with an `orchestration_verified` boolean per entry. **Scores, specs, and dates are never guessed.**
 
-**Scale:** 98 entries across 7 categories — 29 frameworks, 9 protocols, 10 memory systems, 18 platforms, 13 observability/eval tools, 10 benchmarks, 9 papers. **88 verified** on official sources; **10 explicitly marked unverified** (listed in the README with a ⚠️ and a reason, never dropped).
+**Scale:** 99 entries across 7 categories — 30 frameworks, 9 protocols, 10 memory systems, 18 platforms, 13 observability/eval tools, 10 benchmarks, 9 papers. **89 verified** on official sources; **10 explicitly marked unverified** (listed in the README with a ⚠️ and a reason, never dropped).
 
 ## Contents
 https://crewai.com/amp
@@ -73,6 +73,7 @@ Frameworks that define how agents are composed, how work flows between them, and
 - [SuperAGI](https://github.com/TransformerOptimus/SuperAGI) — ✅ TransformerOptimus: dev-first autonomous agent framework — provision/spawn/deploy agents, toolkits marketplace, GUI, action console, agent memory, ReAct predefined workflows. MIT; README carries an "Under Development!" note.
 - [AgentScope](https://agentscope.io) — ✅ AgentScope project: open-source stack for development, evaluation, hosting, memory, and fine-tuning — multi-model calls, retries/fallbacks, tool boundaries, Workspace, Agent Service; JVM framework with multi-agent collaboration; **ReMe** persistent memory across sessions.
 - [Agency Swarm](https://github.com/VRSEN/agency-swarm) — ⚠️ VRSEN: extends the OpenAI Agents SDK for collaborative swarms — declared directed communication flows (no open broadcast), claims-restricted handoffs, organizational role structures. (README snippets only — fetch was rate-limited.)
+- [gAgent](https://codeberg.org/hdd-robot/gAgent) — ✅ LISV / Université Paris-Saclay: C++17 multi-agent framework combining FIPA-based communication, symbolic planning, and optional LLM integration for hybrid neuro-symbolic agent coordination. GPL-3.0.
 
 ### Low-code & visual builders
 
