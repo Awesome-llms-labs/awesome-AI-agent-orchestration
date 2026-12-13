@@ -1789,5 +1789,23 @@
     "verified_date": "2026-09-29",
     "status": "archived",
     "notes": "Archived status carried from verified sibling-repo research (awesome-multi-agents-workflow, 2026-09-29); official repo page not re-fetched in this pass."
+  },
+  {
+    "category": "framework",
+    "description": "Open source AI meta-harness: build, test and run AI agents and MCP tools in production, with any model and no vendor lock-in, from Python, TypeScript, a CLI or an MCP server.",
+    "features": [
+      "C++ runtime with Python and TypeScript SDKs (per repo README)",
+      "Built-in MCP server and CLI (per repo README)",
+      "Model providers as swappable nodes, including local models through Ollama (per repo README)",
+      "MIT license (per repo README)"
+    ],
+    "name": "RocketRide",
+    "orchestration_verified": true,
+    "source_url": "https://github.com/rocketride-org/rocketride-server",
+    "status": "active",
+    "url": "https://github.com/rocketride-org/rocketride-server",
+    "vendor": "RocketRide",
+    "verified_date": "2026-12-12",
+    "notes": "Verified on the official project repo 2026-12-12."
   }
 ]
