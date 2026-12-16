@@ -74,6 +74,7 @@ Frameworks that define how agents are composed, how work flows between them, and
 - [SuperAGI](https://github.com/TransformerOptimus/SuperAGI) — ✅ TransformerOptimus: dev-first autonomous agent framework — provision/spawn/deploy agents, toolkits marketplace, GUI, action console, agent memory, ReAct predefined workflows. MIT; README carries an "Under Development!" note.
 - [AgentScope](https://agentscope.io) — ✅ AgentScope project: open-source stack for development, evaluation, hosting, memory, and fine-tuning — multi-model calls, retries/fallbacks, tool boundaries, Workspace, Agent Service; JVM framework with multi-agent collaboration; **ReMe** persistent memory across sessions.
 - [Agency Swarm](https://github.com/VRSEN/agency-swarm) — ⚠️ VRSEN: extends the OpenAI Agents SDK for collaborative swarms — declared directed communication flows (no open broadcast), claims-restricted handoffs, organizational role structures. (README snippets only — fetch was rate-limited.)
+- [gAgent](https://codeberg.org/hdd-robot/gAgent) — ✅ LISV / Université Paris-Saclay: C++17 multi-agent framework combining FIPA-based communication, symbolic planning, and optional LLM integration for hybrid neuro-symbolic agent coordination. GPL-3.0.
 
 ### Low-code & visual builders
 
