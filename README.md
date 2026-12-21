@@ -111,6 +111,7 @@ Orchestration fails without durable state. These are the memory layers agents re
 - [Redis Agent Memory](https://github.com/redis/agent-memory-server) — ✅ Redis: managed memory layer (part of Redis Iris) — session memory with TTL plus background promotion of extracted facts to long-term store.
 - [Letta](https://letta.com) — ⚠️ Letta (ex-MemGPT): stateful agents from the MemGPT creators (UC Berkeley Sky Computing Lab lineage) — hierarchical memory (self-editing in-context "memory blocks" + archival storage), agents persist over a REST server. (Lineage verified; technical details snippet-level.)
 - [OpenMemory](https://github.com/mem0ai/mem0) — ⚠️ mem0: local-first **MCP application** exposing one shared memory layer as an MCP server — any MCP client (Claude Desktop/Code, Cursor, Windsurf, ChatGPT) reads/writes cross-app memory. (Snippet-level; note several unrelated projects share the "OpenMemory" name.)
+- [ReMynd](https://remyndai.com) — Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ---
 
