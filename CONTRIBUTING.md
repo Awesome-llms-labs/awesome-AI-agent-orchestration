@@ -88,7 +88,7 @@ print(f'OK: {len(d)} entries, {sum(e["orchestration_verified"] for e in d)} veri
 EOF
 ```
 
-CI also runs a lychee link check over every markdown file — if your link 403s to bots, add the domain (regex-bare, e.g. `example\.com`) to `.lychee.toml` rather than removing a good source.
+CI also runs a lychee link check on the links your PR adds or changes (dead links already on main are tracked in a weekly "Dead links report" issue instead) — if your link 403s to bots, add the domain (regex-bare, e.g. `example\.com`) to `.lychee.toml` rather than removing a good source.
 
 ## Pull request checklist
 
