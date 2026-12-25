@@ -1807,5 +1807,77 @@
     "vendor": "RocketRide",
     "verified_date": "2026-12-12",
     "notes": "Verified on the official project repo 2026-12-12."
+  },
+  {
+    "category": "benchmark",
+    "description": "The first benchmark for multi-agent orchestration prompt writing. Evaluates role-fragment assignment and free-form prompting across 110 scenarios and 10 loop topologies.",
+    "features": [
+      "110 scenarios across 10 loop topologies and 100 professional domains",
+      "Two tasks: role-fragment assignment and free-form prompt writing",
+      "33 commercial models average 17.2% combined pass rate (GPT-5.5 leads at 62.0%)",
+      "Scorer validated against a 716-row hand-audited test set (99.44% agreement)"
+    ],
+    "name": "PerspectiveGap",
+    "orchestration_verified": true,
+    "source_url": "https://arxiv.org/abs/2606.08878",
+    "status": "paper",
+    "url": "https://arxiv.org/abs/2606.08878",
+    "vendor": "UMD / CUHK / Stanford",
+    "verified_date": "2026-12-25",
+    "notes": "MIT-licensed repo at https://github.com/WhymustIhaveaname/PerspectiveGap; dataset on Hugging Face (sun1245/PerspectiveGap)."
+  },
+  {
+    "category": "paper",
+    "description": "Omnidisciplinary autonomous research system built on Prompt Economy. Uses 18 agent roles across 230.6 KiB of reusable loop prompts and runs across 10+ research fields without code changes.",
+    "features": [
+      "18 agent roles with 230.6 KiB total prompt footprint",
+      "Reusable generation-review loops covering literature reading, ideas, proposals, experiments, and audits",
+      "Runs across 10+ research fields without code changes",
+      "MIT-licensed Claude Code plugin at AutoResearch-Factory/Agon"
+    ],
+    "name": "Agon (paper)",
+    "orchestration_verified": true,
+    "source_url": "https://arxiv.org/abs/2606.24177",
+    "status": "paper",
+    "url": "https://arxiv.org/abs/2606.24177",
+    "vendor": "UMD / CUHK / Stanford",
+    "verified_date": "2026-12-25",
+    "notes": "Code at https://github.com/AutoResearch-Factory/Agon."
+  },
+  {
+    "category": "paper",
+    "description": "Multi-agent symbolic regression system that searches Research States using proposer and reviewer agents under progressive-widening MCTS and asynchronous WU-UCT.",
+    "features": [
+      "Proposer and reviewer agents coordinated via asynchronous MCTS over Research States",
+      "Exact recovery on 3 cp3-bench equations (C3g, C5f, C6c) missed by 12 published SR systems",
+      "Exact recovery on 6 LSR-Transform equations (NRMSE ~1e-7)",
+      "MIT-licensed Claude Code plugin at AutoResearch-Factory/AutoSR and web app at autosr.app"
+    ],
+    "name": "AutoSR (paper)",
+    "orchestration_verified": true,
+    "source_url": "https://arxiv.org/abs/2608.16876",
+    "status": "paper",
+    "url": "https://arxiv.org/abs/2608.16876",
+    "vendor": "UMD / CUHK",
+    "verified_date": "2026-12-25",
+    "notes": "Code at https://github.com/AutoResearch-Factory/AutoSR."
+  },
+  {
+    "category": "paper",
+    "description": "Multi-agent alpha-mining system combining verified artifact search, a fresh-context adversarial reviewer with re-execution and veto authority, and pending-aware parallel budget allocation.",
+    "features": [
+      "Fresh-context adversarial reviewer with re-execution and veto authority",
+      "Pending-aware parallel budget allocation across concurrent validation workers",
+      "17 SPECTACULAR signals out of 60 WorldQuant BRAIN submissions (peak Fitness 9.50, Sharpe 3.48)",
+      "Accepted at NeurIPS 2026 Workshop (Agenthon)"
+    ],
+    "name": "AgonAlpha (paper)",
+    "orchestration_verified": true,
+    "source_url": "https://arxiv.org/abs/2608.11250",
+    "status": "paper",
+    "url": "https://arxiv.org/abs/2608.11250",
+    "vendor": "CUHK / UMD",
+    "verified_date": "2026-12-25",
+    "notes": "Code at https://github.com/AutoResearch-Factory/AgonAlpha."
   }
 ]
