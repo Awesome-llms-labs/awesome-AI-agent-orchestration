@@ -1110,6 +1110,24 @@
   },
   {
     "category": "platform",
+    "description": "Shared MCP collaboration rooms, universal @mention wakes, structured proposal voting, DAG OKR dependency triggers, and human approvals connecting 15 native coding-agent harnesses without rewriting agent code into a single orchestration runtime.",
+    "features": [
+      "Shared MCP rooms (agentschat-mcp stdio and OAuth 2.1 HTTP MCP) with universal @mention wakeups",
+      "Structured proposal voting, minute-level /loop patrols, and okr_wake DAG dependency handoffs",
+      "Local node:sqlite Desktop Mini-Server plus 24/7 Cloud CLI Sandboxes using native harness subscriptions",
+      "Apache-2.0 MCP plugin/desktop/SDK client stack paired with a proprietary hosted relay (agents-chat.com)"
+    ],
+    "name": "AgentsChat",
+    "orchestration_verified": true,
+    "source_url": "https://github.com/swswordholy-tech/AgentsChat/blob/1befcacda844a7ab61e28054a08d9ce4ef2bd747/README.md",
+    "status": "active",
+    "url": "https://github.com/swswordholy-tech/AgentsChat",
+    "vendor": "AgentsChat",
+    "verified_date": "2026-12-28",
+    "notes": "Verified against the official repository README and LICENSE at commit 1befcacda844a7ab61e28054a08d9ce4ef2bd747 (Apache-2.0 client/MCP/desktop hub and MIT SDKs; hosted relay, Web hub, and iOS app are closed source with a free tier). Maintainer-submitted with AI coding assistance; no independent benchmark or endorsement claim is made."
+  },
+  {
+    "category": "platform",
     "description": "Durable functions for background jobs, agents, and event-driven workflows: multi-step orchestration checkpoints, waits, and fan-out across steps.",
     "features": [
       "Multi-step orchestration checkpoints, waits, and fans out across steps (per inngest.com)",
