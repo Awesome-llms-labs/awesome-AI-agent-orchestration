@@ -9,7 +9,7 @@ A single agent is a loop: prompt, think, act, observe. Orchestration is everythi
 
 **Verification confidence:** every entry is stamped ✅ **verified** (the claim was confirmed on the vendor's official page, the project repo, or the arXiv abstract page; verification dates 2026-09-29/30 and 2026-12-12) or ⚠️ **unverified** (official-page fetch was rate-limited, so facts rest on search snippets only — never invented). Machine-readable records live in [`data/orchestration.json`](data/orchestration.json) with an `orchestration_verified` boolean per entry. **Scores, specs, and dates are never guessed.**
 
-**Scale:** 100 entries across 7 categories — 30 frameworks, 9 protocols, 10 memory systems, 19 platforms, 13 observability/eval tools, 10 benchmarks, 9 papers. **90 verified** on official sources; **10 explicitly marked unverified** (listed in the README with a ⚠️ and a reason, never dropped).
+**Scale:** 101 entries across 7 categories — 30 frameworks, 9 protocols, 10 memory systems, 20 platforms, 13 observability/eval tools, 10 benchmarks, 9 papers. **91 verified** on official sources; **10 explicitly marked unverified** (listed in the README with a ⚠️ and a reason, never dropped).
 
 ## Contents
 https://crewai.com/amp
@@ -128,6 +128,7 @@ Someone else's computers, running your agents — with deployment, scaling, and 
 - [IBM watsonx Orchestrate](https://www.ibm.com/think/topics/multi-agent-collaboration) — ✅ IBM: enterprise multi-agent collaboration — supervisor/orchestrator routes work across skills (independent agents) via Intent Parser and Flow Orchestrator, with shared context/memory, cross-agent visibility, and cost monitoring.
 - [UiPath Maestro](https://www.uipath.com/platform/agentic-automation) — ✅ UiPath: agentic automation control plane coordinating **humans, agents, and systems** — Orchestration (BPMN/Flow/Case), Execution, Governance layers; human judgment as a first-class workflow step; agent registry governing third-party agents (Foundry, Bedrock, LangChain, CrewAI); durable pause/resume/recover.
 - [CrewAI AMP](https://crewai.com/amp) — ✅ CrewAI Inc.: managed enterprise suite — build crews in Crew Studio (visual/YAML), deploy to managed infrastructure, consume via API endpoints; executions, live crews, and seats metered.
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — ✅ AgentsChat: shared MCP rooms, universal `@mention` wakes, structured proposal voting, DAG OKR dependency wakes, and human approvals across 15 coding-agent harnesses (Claude Code, Codex, Gemini Desktop, Antigravity, Cursor, OpenClaw). Apache-2.0 client/MCP/SQLite desktop hub; hosted relay and Web/iOS apps at [agents-chat.com](https://agents-chat.com) are proprietary.
 - [Cloudflare Agents](https://developers.cloudflare.com/agents/) — ✅ Cloudflare: stateful agents on Workers (Durable Objects) that coordinate other agents via `getAgentByName`; official multi-agent worker/pipeline examples.
 - [Gemini Enterprise (formerly Google Agentspace)](https://cloud.google.com/geminienterprise) — ⚠️ Google Cloud: the employee-facing governed AI platform (enterprise connectors, agents, search/chat) — distinct from the developer-facing Agent Platform above. (Snippet-level.)
 
