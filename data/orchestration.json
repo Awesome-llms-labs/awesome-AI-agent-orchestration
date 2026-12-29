@@ -1825,5 +1825,22 @@
     "vendor": "RocketRide",
     "verified_date": "2026-12-12",
     "notes": "Verified on the official project repo 2026-12-12."
+  },
+  {
+    "name": "NeoMundi Agentic Metrology",
+    "vendor": "NeoMundi",
+    "url": "https://github.com/neomundi-io/n8n-nodes-neomundi",
+    "description": "The n8n connector groups model observations into ordered mission manifests and compares measurements across repeated passes.",
+    "category": "observability",
+    "features": [
+      "mission manifests",
+      "step-level observations",
+      "run comparison"
+    ],
+    "orchestration_verified": true,
+    "source_url": "https://github.com/neomundi-io/n8n-nodes-neomundi/blob/f6fb7e6b9d3621b271d114a2583435dce0dba342/examples/02_mission_passes.json",
+    "verified_date": "2026-12-29",
+    "status": "active",
+    "notes": "The linked 0.2.0 example compares fixed n8n mission inputs locally. Hosted observation calls require credentials."
   }
 ]
