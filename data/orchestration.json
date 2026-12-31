@@ -525,6 +525,26 @@
     "notes": "Verified on the official project repo/docs 2026-09-29."
   },
   {
+    "category": "framework",
+    "description": "Open-source C++17 framework for hybrid neuro-symbolic multi-agent systems combining standardized communication, symbolic planning and optional LLM integration.",
+    "features": [
+      "C++17",
+      "FIPA ACL",
+      "Multi-agent coordination",
+      "Symbolic planning",
+      "LLM integration",
+      "Neuro-symbolic agents"
+    ],
+    "name": "gAgent",
+    "orchestration_verified": true,
+    "source_url": "https://codeberg.org/hdd-robot/gAgent",
+    "status": "active",
+    "url": "https://codeberg.org/hdd-robot/gAgent",
+    "vendor": "LISV / Université Paris-Saclay / UVSQ",
+    "verified_date": "2026-12-01",
+    "notes": "GPL-3.0. Research-oriented framework. Affiliation disclosed by the project author."
+  },
+  {
     "category": "protocol",
     "description": "Open protocol for agent-to-agent communication: agent discovery via Agent Cards, a task lifecycle state machine, and three equivalent transports.",
     "features": [
